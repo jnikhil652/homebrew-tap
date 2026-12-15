@@ -5,23 +5,23 @@ class Tabpilot < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.6.0/tabpilot-darwin-arm64"
-      sha256 "b539635734d5dfdd63de7ede8ed259aabb7eb1ed6da0f967a4d85991e9bb5f26"
+      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.7.0/tabpilot-darwin-arm64"
+      sha256 "d830bf286ae81ad88d657f2ab48c8ab548467d29d8429a7a82f9b08771259523"
     end
     on_intel do
-      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.6.0/tabpilot-darwin-x64"
-      sha256 "12c2f16878768d3b541757bf0a30902b1591a23270f75396ca0054994596c70b"
+      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.7.0/tabpilot-darwin-x64"
+      sha256 "d1eb07b3d9d61d399c99d67f0dc277b96d4fc1e1f408619825a69d47b56ff121"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.6.0/tabpilot-linux-arm64"
-      sha256 "4ea481b85ba449bddcf3245e8acec9affecf15ff56f92eb9c36957d0e83a42a3"
+      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.7.0/tabpilot-linux-arm64"
+      sha256 "3a0ca6bb533be63d428aab97647667ce67f9be57ad376098c1ff96e786581316"
     end
     on_intel do
-      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.6.0/tabpilot-linux-x64"
-      sha256 "9556cc3eb3b2f5051f382e0e781f424ca5cc3123d11472988cbc2d28759efa2d"
+      url "https://github.com/jnikhil652/tabpilot/releases/download/v0.7.0/tabpilot-linux-x64"
+      sha256 "90b7664610b4da2d9e6c512fcfc6c37adfdda0e92449ddb0961e9d224585ac21"
     end
   end
 
