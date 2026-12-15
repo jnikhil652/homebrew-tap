@@ -1,7 +1,6 @@
 class Tabpilot < Formula
   desc "Local browser control for coding agents"
   homepage "https://github.com/jnikhil652/tabpilot"
-  version "0.4.0"
   license "MIT"
 
   on_macos do

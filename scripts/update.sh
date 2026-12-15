@@ -9,7 +9,6 @@ cat > "$(dirname "$0")/../Formula/tabpilot.rb" <<RUBY
 class Tabpilot < Formula
   desc "Local browser control for coding agents"
   homepage "https://github.com/jnikhil652/tabpilot"
-  version "${version}"
   license "MIT"
 
   on_macos do
