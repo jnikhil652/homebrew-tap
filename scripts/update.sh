@@ -39,8 +39,8 @@ class Tabpilot < Formula
 
   def caveats
     <<~EOS
-      Add the browser extension, then connect it with its id:
-        tabpilot install --extension-id <id>
+      Add TabPilot from the Chrome Web Store, then connect it:
+        tabpilot install
       Steps: https://github.com/jnikhil652/tabpilot#quickstart
 
       After an upgrade, run "tabpilot install" again.
